@@ -1,1 +1,1 @@
-来自ChatNow开发组的问候
+ChatNow开发组
