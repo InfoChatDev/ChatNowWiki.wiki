@@ -1,0 +1,1 @@
+20241120,InfoChat开发组决定了重新使用PHP编写ChatNow，并决定开源
